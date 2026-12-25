@@ -7,6 +7,8 @@ The BRIDGE Randomized Clinical Trial](https://jamanetwork.com/journals/jamanetwo
 
 - [Disparities by Race/Ethnicity and Sex in the Relationship Between Adverse Childhood Experiences (ACEs) and Suicidality](https://github.com/adrianharrisAIhub/JAACAP_ACEs)
 
+- [Suicidal Outcomes Among Adolescent Females Exploration of Important Risk and Protective Factors](https://github.com/adrianharrisAIhub/Suicidal-Outcomes-Among-Adolescent-Females-Exploration-of-Important-Risk-and-Protective-Factors) 
+
 - [Education, Income, Wealth, and Discrimination in Black-White Allostatic Load Disparities](https://www.sciencedirect.com/science/article/abs/pii/S0749379724000783)
 
 - [Determinants of Breast Cancer Screening Adherence During the COVID-19 Pandemic in a Cohort at Increased Inherited Cancer Risk in the United States](https://journals.sagepub.com/doi/full/10.1177/10732748241272727)
